@@ -748,10 +748,6 @@
 				>
 			</File>
 			<File
-				RelativePath=".\preview.h"
-				>
-			</File>
-			<File
 				RelativePath=".\resource.h"
 				>
 			</File>
