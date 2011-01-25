@@ -1,0 +1,154 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// English (U.S.) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+#ifdef _WIN32
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+#pragma code_page(1252)
+#endif //_WIN32
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_CMAX_PANEL DIALOGEX 0, 0, 109, 120
+STYLE DS_SETFONT | WS_CHILD | WS_VISIBLE
+FONT 8, "MS Sans Serif", 0, 0, 0x1
+BEGIN
+    CTEXT           "CrystalMax",IDC_STATIC,7,7,95,13
+    CTEXT           "Export the scene to a\nCrystal Space World.",IDC_STATIC,7,31,95,17
+    PUSHBUTTON      "Export as World",EXPORT_WORLD,23,52,58,16
+    CTEXT           "Export objects to a\nCrystal Space library.",IDC_STATIC,7,79,95,23
+    PUSHBUTTON      "Export as Library",EXPORT_LIBRARY,23,98,58,18
+END
+
+IDD_SECTOR_PANEL DIALOG  0, 0, 108, 44
+STYLE DS_SETFONT | WS_CHILD | WS_VISIBLE
+FONT 8, "MS Sans Serif"
+BEGIN
+    LTEXT           "Ambient:",IDC_AMBIENT_STATIC,6,6,38,8
+    CONTROL         "Ambient",IDC_AMBIENT,"ColorSwatch",WS_GROUP,40,5,44,10
+END
+
+IDD_MESH_PANEL DIALOG  0, 0, 108, 44
+STYLE DS_SETFONT | WS_CHILD | WS_VISIBLE
+FONT 8, "MS Sans Serif"
+BEGIN
+    LTEXT           "Type:",IDC_MESHTYPE_STATIC,6,7,20,8
+    COMBOBOX        IDC_MESHTYPE,26,5,50,8,CBS_DROPDOWNLIST|WS_GROUP
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO 
+BEGIN
+    IDD_PANEL, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 102
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 205
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE 
+BEGIN
+    IDS_LIBDESCRIPTION        "CrystalSpace Utilities"
+    IDS_CATEGORY              "CrystalMax"
+    IDS_PARAMS                "Parameters"
+    IDS_CRYSTALMAX_CLASS_NAME "CrystalMax"
+    IDS_CS_SECTOR_HELPER_CLASS_NAME "Sector"
+    IDS_CS_MESH_HELPER_CLASS_NAME "Mesh"
+    IDS_AMBIENT               "Ambient"
+    IDS_MESHTYPE              "Mesh Type"
+    IDS_MESHTYPE_DEFAULT      "Default"
+    IDS_MESHTYPE_STATIC       "Static"
+    IDS_MESHTYPE_INSTANCED    "Instanced"
+END
+
+#endif    // English (U.S.) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+/////////////////////////////////////////////////////////////////////////////
+// English (U.K.) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENG)
+#ifdef _WIN32
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_UK
+#pragma code_page(1252)
+#endif //_WIN32
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+3 TEXTINCLUDE 
+BEGIN
+    "\r\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+#endif    // English (U.K.) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+ /////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

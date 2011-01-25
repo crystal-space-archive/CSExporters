@@ -1,0 +1,8 @@
+LIBRARY	PnPTCCrystalSpaceExportPlugIn
+
+EXPORTS
+  GetPlugInApiID @1
+  GetPlugInName @2
+  GetPlugInGUID @3
+  CreatePlugin @4
+  DestroyPlugin @5
